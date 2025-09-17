@@ -8,5 +8,5 @@
 
 ## Print da tela da página criada (Curriculum Vitae)
 
-![Image](https://github.com/user-attachments/assets/e63c9962-2c2c-4289-ae03-224532922bb0)
+<img width="944" height="857" alt="Image" src="https://github.com/user-attachments/assets/4708c3e5-816f-4939-ad6a-8631ad0ee8e9" />
 
